@@ -583,13 +583,14 @@ table {
   row-gap: 0;
   grid-template-columns: 15rem 1fr;
   align-items: baseline;
-  padding: 5px 0 6px;
+  padding: 14px 0;
   border-block-start: 1px solid var(--color-border);
 
   &:first-child { border-block-start: none; }
 
   @media (max-width: 800px) {
-    grid-template-columns: 8rem 1fr; /* max-content is variable per row */
+    grid-template-columns: 1fr;
+    row-gap: 2px;
   }
 }
 
@@ -607,7 +608,10 @@ a.post-item {
   font-feature-settings: "tnum" 1;
   text-align: end;
 
-  @media (max-width: 800px) { font-size: 16px; }
+  @media (max-width: 800px) {
+    font-size: 0.75rem;
+    text-align: start;
+  }
 }
 
 .post-item-title {
@@ -621,6 +625,8 @@ a.post-item {
 
 .post-item-description {
   grid-column: 2;
+
+  @media (max-width: 800px) { grid-column: 1; }
   margin: 0;
   font-size: 0.7em;
   color: var(--color-muted);
