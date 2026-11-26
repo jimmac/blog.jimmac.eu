@@ -24,6 +24,6 @@ When I came out of the [best movie of 2026](/2026/digger/), I didn't know it was
 
 In the gaming world, GTA6 came with the same formula, a few tweaks on the engagement bait, and is praised to the moon (rightfully so). Perhaps this movie landed so well on me thanks to what happened around us, rather than standing out among greatness. But it was just what I needed.
 
-I was a little surprised how *moth* was translated to *mol* in the Czech subtitles. I'm suspecting LLMs everywhere now.
+The Czech subtitles turned *moth* into *mol*, which is no generic word at all — it names the clothes moth specifically, a creature with nothing in common with the one on screen. Lately I find myself suspecting an LLM behind every slightly off note like that.
 
 ★★★★★
