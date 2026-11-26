@@ -15,7 +15,7 @@ related = [
   "posts/2026-07-06-the-machinist/index.md",
   "posts/2026-10-15-digger/index.md",
 ]
-#audio = "speech.opus"
+audio = "speech.opus"
 +++
 
 *"You never killed anyone in Czechoslo-fucking-vakia. You just know I can't spell it."*
