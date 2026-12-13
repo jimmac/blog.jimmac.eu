@@ -3,6 +3,7 @@ title = "2026 Wrapped!"
 description = "A photo diary of a year of GNOME visual design work — icons, wallpapers, sketches."
 date = 2026-12-13
 slug = "gnome-wrapped"
+mastodon_url = "https://mastodon.social/@jimmac/117781114024672990"
 [taxonomies]
 tags = ["work", "gnome", "design", "photography"]
 [extra]
