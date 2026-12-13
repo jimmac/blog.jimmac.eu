@@ -1173,6 +1173,14 @@ pre {
 
 img.centered { display: block; margin: auto; }
 img.full     { display: block; width: 100%; }
+.page-content iframe.full {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  min-height: 0;
+  border: 0;
+}
 
 /* Break a banner out of the reading column to the viewport edges. */
 .page-content img.full-bleed {

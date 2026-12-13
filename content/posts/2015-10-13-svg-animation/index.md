@@ -72,6 +72,6 @@ There are many js based frameworks to aid creating and animating SVG documents i
 
 [Google Webdesigner](https://www.google.com/webdesigner/) has all the necessary visual tools like property keyframing and a global timeline. Sadly it produces a rather less self contained set of html, js and css files. I didn't figure out a way how that could be brought into Mallard.
 
-<iframe class="image full" height="600" src="/assets/statichtml/2015-10-13-googledesign.html" title="Google Web Designer animation demo"></iframe>
+<iframe class="image full" src="2015-10-13-googledesign.html" title="Google Web Designer animation demo"></iframe>
 
 In the end, even though the animations don't seem to be that complex, maintaining them by hand doesn't seem very doable. A visual editor is required. If Google Webdesigner can be taught to produce a standalone SVG or Mallard taught to use iframes, I'm all ear. Any pointers to a similar tool is also welcome.
