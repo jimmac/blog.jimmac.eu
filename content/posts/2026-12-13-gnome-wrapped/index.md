@@ -7,9 +7,10 @@ slug = "gnome-wrapped"
 tags = ["work", "gnome", "design", "photography"]
 [extra]
 image = "20260128-180200778.avif"
+audio = "speech.opus"
 +++
 
-Taking screenshots with your phone has the advantage of not losing them at the end of the year. Enjoy these "photos" of GNOME-visual-design-related things I've made in 2026. You might think it's too early to wrap up 2026, but I'm taking some time off to let my eyes rest from staring at the screens all day. Not sure how well I'll do there, but try I will.
+Taking screenshots with your phone has the advantage of not losing them at the end of the year. Enjoy these "photos" of GNOME-visual-design-related things I've made in 2026. You might think it's too early to wrap up the year, but I'm taking some time off to let my eyes rest from staring at the screens all day. Not sure how well I'll do there, but try I will.
 
 <div class="image-grid square">
 <a href="20260128-180200778.avif" class="big"><img loading="lazy" src="20260128-180200778.avif" alt="Began the year making empty states somewhat less weird."></a>
@@ -43,4 +44,4 @@ Taking screenshots with your phone has the advantage of not losing them at the e
 
 Here's to 2027 — more icons, more wallpapers, more sketches before the machines take everything from us. 
 
-Huge thanks to *gnoman* and *Javad* for the brilliant animation work, and to *Hylke* for his grandiose return and carrying the app icon torch (*gnoman* also helped a lot there). And props to *Philipp* and *Tobias*, who did the actual designing while I was off fiddling with pixels.
+Huge thanks to *gnoman* and *Javad* for the brilliant animation work, and to *Hylke* for his grandiose return and carrying the app icon torch (*gnoman* also helped a lot there). And props to *Philipp* and *Tobias*, who between them did the bulk of the app design this year.
