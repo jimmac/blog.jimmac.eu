@@ -1,7 +1,7 @@
 {# Navbar partial #}
 {% set nav_current_path = current_path | default(value="") %}
-<div class="navbar" role="navigation">
-  <nav class="menu">
+<div class="navbar">
+  <nav class="menu" aria-label="Main navigation">
     <a class="brand" href="/">
       <img class="brand-avatar" src="{{ config.extra.author.avatar }}" alt="" />
       <span class="brand-name">{{ config.extra.author.name }}</span>

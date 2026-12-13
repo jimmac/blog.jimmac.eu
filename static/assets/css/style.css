@@ -117,7 +117,7 @@
   transition: background-color 75ms ease-in, border-color 75ms ease-in;
 }
 
-html { width: 100vw; scroll-behavior: smooth; }
+html { width: 100%; scroll-behavior: smooth; }
 
 @view-transition { navigation: auto; }
 
@@ -133,6 +133,9 @@ p, blockquote, pre, hr, dl, dd, ol, ul, figure {
 
 body {
   min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   position: relative;
   color: var(--color-text);
   background-color: var(--color-bg);
@@ -320,12 +323,18 @@ mark, ::selection {
 .wrapper {
   max-width: calc(var(--width-narrow) - var(--space) * 2);
   position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
   margin-inline-end: auto;
   margin-inline-start: auto;
   padding-inline-end: var(--space);
   padding-inline-start: var(--space);
+  box-sizing: border-box;
 
   &::after { content: ""; display: table; clear: both; }
+
+  & > main { flex: 1 0 auto; }
 
   @media (max-width: 800px) {
     max-width: calc(var(--width-narrow) - var(--space));

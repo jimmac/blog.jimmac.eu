@@ -19,7 +19,7 @@
         <h1 class="header-title" itemprop="headline">
           {{ page.title }}
           {%- if page.extra.audio %}
-          <button class="tts-button"
+          <button type="button" class="tts-button"
                   aria-label="Read the article using artificial voice"
                   title="Read the article using artificial voice"
                   data-src="{{ page.extra.audio }}">
@@ -118,7 +118,7 @@
   {% endif %}
 
   {% if page.lower or page.higher %}
-  <nav class="post-nav">
+  <nav class="post-nav" aria-label="Post navigation">
     {% if page.lower %}
     <a class="post-nav-item post-nav-prev" href="{{ page.lower.permalink }}">
       <div class="nav-arrow">Previous</div>

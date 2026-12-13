@@ -41,7 +41,7 @@
       {% endfor %}
     </div>
 
-    <h3 class="posts-item-note" aria-label="Older Posts">Older Posts</h3>
+    <h3 class="posts-item-note">Older Posts</h3>
     {% for post in posts_section.pages[4:13] %}
       <a href="{{ post.permalink }}" class="post-item">
         <span class="post-item-date">{{ post.date | date(format="%b %d, %Y") }}</span>
