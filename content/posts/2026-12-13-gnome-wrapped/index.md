@@ -3,12 +3,12 @@ title = "2026 Wrapped!"
 description = "A photo diary of a year of GNOME visual design work — icons, wallpapers, sketches."
 date = 2026-12-13
 slug = "gnome-wrapped"
-mastodon_url = "https://mastodon.social/@jimmac/117781114024672990"
 [taxonomies]
-tags = ["work", "gnome", "design", "photography"]
+tags = ["work", "gnome", "design"]
 [extra]
 image = "20260128-180200778.avif"
 audio = "speech.opus"
+mastodon_url = "https://mastodon.social/@jimmac/117781114024672990"
 +++
 
 Taking screenshots with your phone has the advantage of not losing them at the end of the year. Enjoy these "photos" of GNOME-visual-design-related things I've made in 2026. You might think it's too early to wrap up the year, but I'm taking some time off to let my eyes rest from staring at the screens all day. Not sure how well I'll do there, but try I will.
