@@ -637,11 +637,124 @@ a.post-item {
    ============================================================ */
 
 .footer {
-  margin-block-start: 8em;
-  margin-block-end: 2em;
-  text-align: center;
+  margin-block-start: 4rem;
+  align-self: stretch;
 
-  @media (max-width: 800px) { margin-block-start: 3em; }
+  /* full-bleed without 100vw's scrollbar overflow */
+  background: var(--dark4);
+  box-shadow: 0 0 0 100vmax var(--dark4);
+  clip-path: inset(0 -100vmax);
+
+  /* footer is always dark, so text needs light variants */
+  --footer-fg:           var(--light1);
+  --footer-fg-secondary: var(--light5);
+  --footer-icon:         var(--light5);
+  --footer-icon-hover:   var(--light1);
+  --footer-tile:         oklch(from var(--light1) l c h / 0.1);
+
+  .footer-links {
+    max-width: var(--width-wide);
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 1.5rem 2rem;
+      grid-template-columns: 1fr;
+
+      @media (min-width: 800px) {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    li {
+      margin: 0;
+
+      /* suppress the global list-item dash */
+      &::before { content: none; }
+    }
+
+    a {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      position: relative;
+      isolation: isolate;
+      padding: 0.75rem 1rem;
+      margin-inline-start: -1rem;
+      color: var(--footer-fg);
+      text-decoration: none;
+
+      /* rounded tile that fades and scales in behind the content */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        border-radius: var(--radius);
+        background-color: var(--footer-tile);
+        opacity: 0;
+        scale: 0.9;
+        transition: opacity 200ms var(--smooth-ease),
+                    scale 200ms var(--bounce-ease);
+      }
+
+      svg {
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+        fill: var(--footer-icon);
+        transition: fill 200ms var(--smooth-ease);
+      }
+
+      svg.stroke-icon {
+        fill: none;
+        stroke: var(--footer-icon);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--footer-fg);
+        outline-offset: 4px;
+      }
+
+      &:hover::before {
+        opacity: 1;
+        scale: 1;
+      }
+
+      &:hover {
+        svg {
+          fill: var(--footer-icon-hover);
+        }
+
+        svg.stroke-icon {
+          fill: none;
+          stroke: var(--footer-icon-hover);
+        }
+      }
+
+      .text {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+
+        .label {
+          font-weight: 700;
+          font-size: 0.875rem;
+          color: var(--footer-fg);
+        }
+
+        .desc {
+          font-size: 0.75rem;
+          line-height: 1.4;
+          color: var(--footer-fg-secondary);
+        }
+      }
+    }
+  }
 }
 
 /* ============================================================
