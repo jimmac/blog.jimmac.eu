@@ -777,6 +777,12 @@ a.post-item {
   flex-direction: column;
   height: 75vh;
 
+  & img {
+    max-width: 320px;
+    max-height: 45vh;
+    margin-inline: auto;
+  }
+
   & .title {
     font-size: 5em;
     font-weight: var(--weight-bold);
