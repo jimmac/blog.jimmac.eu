@@ -1,16 +1,13 @@
-// Lightbox for .image-grid photos.
+// Lightbox for .image-grid photos and <a data-lightbox> linked images.
 // Click an image to open it full size; arrows/Escape navigate or close.
 (function () {
-  const grids = document.querySelectorAll('.image-grid');
-  if (!grids.length) return;
-
-  const links = Array.from(document.querySelectorAll('.image-grid a'));
-  // Full-size URL from the link when present, otherwise the image itself.
-  const fullsize = links.length
-    ? links.map((a) => a.href)
-    : Array.from(document.querySelectorAll('.image-grid img')).map((i) => i.src);
-  const images = Array.from(document.querySelectorAll('.image-grid img'));
+  const images = Array.from(document.querySelectorAll('.image-grid img, a[data-lightbox] > img'));
   if (!images.length) return;
+  // Full-size URL from the wrapping link when present, otherwise the image itself.
+  const fullsize = images.map((image) => {
+    const anchor = image.closest('a');
+    return anchor ? anchor.href : image.src;
+  });
 
   let current = -1;
 

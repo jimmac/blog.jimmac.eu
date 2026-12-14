@@ -2462,3 +2462,7 @@ body.lightbox-open { overflow: hidden; }
     & .lightbox-next { right: calc(env(safe-area-inset-right, 0px) + 0.5rem); }
   }
 }
+
+/* LIGHTBOX — opt-in linked images */
+a[data-lightbox] { cursor: zoom-in; }
+a[data-lightbox] img { cursor: zoom-in; }
