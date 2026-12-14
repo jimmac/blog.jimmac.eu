@@ -37,6 +37,12 @@
   const img = overlay.querySelector('img');
   const caption = overlay.querySelector('figcaption');
 
+  // Keep the caption from widening the figure beyond the image:
+  // cap its width to the rendered image width once it loads.
+  img.addEventListener('load', () => {
+    caption.style.maxWidth = img.offsetWidth + 'px';
+  });
+
   function show(index) {
     current = (index + images.length) % images.length;
     const source = images[current];
