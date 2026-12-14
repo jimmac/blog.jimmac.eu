@@ -84,6 +84,29 @@
     if (e.target === overlay) close();
   });
 
+  // Swipe navigation: left/right to navigate, down to close.
+  let touchStart = null;
+  overlay.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) { touchStart = null; return; }
+    touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
+  }, { passive: true });
+  overlay.addEventListener('touchend', (e) => {
+    if (!touchStart) return;
+    const touch = e.changedTouches[0];
+    const dx = touch.clientX - touchStart.x;
+    const dy = touch.clientY - touchStart.y;
+    const dt = Date.now() - touchStart.t;
+    touchStart = null;
+    if (dt > 800) return;
+    const absX = Math.abs(dx);
+    const absY = Math.abs(dy);
+    if (absX > 50 && absX > absY * 1.5) {
+      show(current + (dx < 0 ? 1 : -1));
+    } else if (dy > 60 && absY > absX * 1.5) {
+      close();
+    }
+  }, { passive: true });
+
   document.addEventListener('keydown', (e) => {
     if (!overlay.classList.contains('open')) return;
     if (e.key === 'Escape') close();
