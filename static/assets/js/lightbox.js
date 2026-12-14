@@ -24,12 +24,12 @@
   const ICON_RIGHT = '<svg viewBox="0 0 16 16" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M 6 13 L 11.006 8 L 6 3"/></svg>';
 
   overlay.innerHTML = `
-    <button class="lightbox-close" aria-label="Close">${ICON_X}</button>
-    <button class="lightbox-prev" aria-label="Previous photo">${ICON_LEFT}</button>
     <figure>
       <img alt="">
       <figcaption></figcaption>
     </figure>
+    <button class="lightbox-close" aria-label="Close">${ICON_X}</button>
+    <button class="lightbox-prev" aria-label="Previous photo">${ICON_LEFT}</button>
     <button class="lightbox-next" aria-label="Next photo">${ICON_RIGHT}</button>
   `;
   document.body.appendChild(overlay);
