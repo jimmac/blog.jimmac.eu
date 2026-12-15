@@ -6,7 +6,7 @@ slug = "gnome-wrapped"
 [taxonomies]
 tags = ["work", "gnome", "design"]
 [extra]
-image = "20260128-180200778.avif"
+image = "thumb.webp"
 audio = "speech.opus"
 mastodon_url = "https://mastodon.social/@jimmac/117781114024672990"
 +++
